@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresísima | El sabor más fresco</title>
+<meta name="description" content="Fresas con crema artesanales y toppings premium en Santa Marta.">
+<style>
+:root{
+--rojo:#C62828;--verde:#2E7D32;--crema:#FFF8F0;--beige:#F5E6D3;--texto:#333333;
+}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--crema);color:var(--texto)}
+header{position:sticky;top:0;background:#fff;padding:10px 6%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.08);z-index:10}
+header img{height:60px}
+nav a{text-decoration:none;color:var(--texto);margin:0 12px;font-weight:bold}
+.btn{background:var(--rojo);color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:60px 6%;align-items:center}
+.hero img{width:100%;border-radius:20px}
+h1,h2{color:#B71C1C}
+section{padding:60px 6%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.08)}
+.card img{width:100%;display:block}
+.card .c{padding:18px}
+.price{color:var(--rojo);font-size:26px;font-weight:bold}
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+.benefits div{background:#fff;padding:20px;border-radius:12px;text-align:center}
+.prep{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.prep img{width:100%;border-radius:18px}
+.test{background:#fff;padding:20px;border-radius:15px}
+.faq details{background:#fff;margin:10px 0;padding:15px;border-radius:10px}
+form{display:grid;gap:12px}
+input,textarea{padding:12px;border:1px solid #ccc;border-radius:8px}
+iframe{width:100%;height:320px;border:0;border-radius:12px}
+footer{background:#222;color:#fff;padding:30px 6%;text-align:center}
+@media(max-width:768px){.hero,.prep{grid-template-columns:1fr}nav{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+<img src="imagenes/logo-fresisima.png" alt="Logo Fresísima">
+<nav>
+<a href="#productos">Productos</a>
+<a href="#preparacion">Preparación</a>
+<a href="#contacto">Contacto</a>
+</nav>
+<a class="btn" href="https://wa.me/573246898929">WhatsApp</a>
+</header>
+
+<section class="hero">
+<div>
+<h1>Las fresas con crema más irresistibles de Santa Marta</h1>
+<p>Fresas frescas, crema artesanal y toppings premium preparados al instante.</p>
+<a class="btn" href="https://wa.me/573246898929">Pedir ahora</a>
+</div>
+<img src="imagenes/banner-principal.jpg" alt="Banner principal">
+</section>
+
+<section>
+<h2>¿Por qué elegir Fresísima?</h2>
+<div class="benefits">
+<div>🍓 Ingredientes frescos</div>
+<div>🥛 Crema artesanal</div>
+<div>✨ Más de 20 toppings</div>
+<div>❤️ Hecho con amor</div>
+</div>
+</section>
+
+<section id="productos">
+<h2>Nuestros Productos</h2>
+<div class="grid">
+<div class="card"><img src="imagenes/fresas-clasicas.jpg"><div class="c"><h3>Clásicas</h3><p>La receta tradicional.</p><div class="price">$12.000</div><a class="btn" href="https://wa.me/573246898929">Pedir</a></div></div>
+<div class="card"><img src="imagenes/fresas-oreo.jpg"><div class="c"><h3>Oreo</h3><p>Con galleta Oreo triturada.</p><div class="price">$15.000</div><a class="btn" href="https://wa.me/573246898929">Pedir</a></div></div>
+<div class="card"><img src="imagenes/fresas-premium.jpg"><div class="c"><h3>Premium</h3><p>Chocolate, nueces y salsa especial.</p><div class="price">$18.000</div><a class="btn" href="https://wa.me/573246898929">Pedir</a></div></div>
+<div class="card"><img src="imagenes/fresas-tropicales.jpg"><div class="c"><h3>Tropicales</h3><p>Mango, kiwi y maracuyá.</p><div class="price">$17.000</div><a class="btn" href="https://wa.me/573246898929">Pedir</a></div></div>
+</div>
+</section>
+
+<section id="preparacion" class="prep">
+<img src="imagenes/preparacion.png" alt="Preparación">
+<div>
+<h2>Así preparamos cada pedido</h2>
+<p>Cada vaso se prepara al instante con fruta fresca, crema artesanal y toppings seleccionados para ofrecer una experiencia deliciosa en cada bocado.</p>
+</div>
+</section>
+
+<section>
+<h2>Lo que dicen nuestros clientes</h2>
+<div class="grid">
+<div class="test">⭐⭐⭐⭐⭐<br><strong>Laura G.</strong><br>Las mejores fresas con crema que he probado.</div>
+<div class="test">⭐⭐⭐⭐⭐<br><strong>Camilo R.</strong><br>Excelente presentación y sabor.</div>
+<div class="test">⭐⭐⭐⭐⭐<br><strong>Daniela M.</strong><br>Perfectas para compartir y tomar fotos.</div>
+</div>
+</section>
+
+<section class="faq">
+<h2>Preguntas Frecuentes</h2>
+<details><summary>¿Tienen domicilio?</summary>Sí, vía WhatsApp.</details>
+<details><summary>¿Qué horarios manejan?</summary>Todos los días de 2:00 p.m. a 10:00 p.m.</details>
+<details><summary>¿Aceptan pagos electrónicos?</summary>Sí.</details>
+<details><summary>¿Puedo personalizar mi topping?</summary>Sí.</details>
+<details><summary>¿Dónde están ubicados?</summary>Zazue Plaza Local 125.</details>
+</section>
+
+<section id="contacto">
+<h2>Haz tu pedido</h2>
+<form onsubmit="event.preventDefault();window.open('https://wa.me/573246898929?text='+encodeURIComponent('Hola, mi nombre es '+nombre.value+' y deseo realizar un pedido. '+mensaje.value));">
+<input id="nombre" placeholder="Nombre" required>
+<input placeholder="Celular">
+<textarea id="mensaje" placeholder="¿Qué deseas pedir?"></textarea>
+<button class="btn">Enviar por WhatsApp</button>
+</form>
+<h3>Ubicación</h3>
+<iframe src="https://maps.google.com/maps?q=Zazue%20Plaza%20Santa%20Marta&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+<img src="imagenes/logo-fresisima.png" alt="Logo" style="height:70px"><br>
+Centro Comercial Zazue Plaza - Local 125 - Santa Marta<br>
+WhatsApp: 324 689 8929<br>
+© 2026 Fresísima. Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
